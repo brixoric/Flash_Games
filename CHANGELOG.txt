@@ -1,0 +1,25 @@
+# Changelog for my collection of Flash games
+
+# Changelog syntax:
+# [ver] on [month] [day] [year] at [time]
+# - [title]
+# 
+# [changes]
+
+1.1.1 on February 1 2025 at 4:30 PM
+- Legal disclaimer added
+
+Legal disclaimer so I dont get sued.
+
+1.1 on February 1 2025 at 4:24 PM
+- Flash players now included
+
+Added Ruffle and Adobe Flash Player in the Flash_Players folder.
+You can now play these games FULLY OFFLINE! No need to downlaod a flash player, I added them!
+
+1.0 on February 1 2025 at 4:01 PM
+- Initial release
+
+Added The Impossible Quiz, Fireboy and Watergirl, The Henry Stickmin
+Collection, Bloons Tower Defense, Riddle School, Trollface Quest, Papa's
+Games, and Miscellaneous (other).

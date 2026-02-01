@@ -1,0 +1,85 @@
+LEGAL NOTICE AND DISCLAIMER
+
+This repository is an unofficial, non-commercial archival project.
+
+COPYRIGHT AND OWNERSHIP NOTICE
+
+This repository contains an unofficial collection of Adobe Flash-based games and related software for preservation, archival, educational, and historical reference purposes.
+
+All games, assets, characters, logos, trademarks, and other intellectual property included in this repository are the property of their respective copyright holders. No ownership of any included game or intellectual property is claimed.
+
+This project is not affiliated with, endorsed by, sponsored by, or approved by any original developers, publishers, or rights holders.
+
+Included works are associated with, but not limited to, the following creators and studios:
+
+    PuffballsUnited (Henry Stickmin Collection)
+
+    Splapp-me-do (The Impossible Quiz 1 and 2)
+
+    Oslo Albet (Fireboy and Watergirl series)
+
+    Ninja Kiwi (Bloons TD 1 through 5, including Bloons TD 4 Expansion)
+
+    JonBro (Riddle School series)
+
+    Trollface Quest developers
+
+    Flipline Studios (Papa's Games series)
+
+    Additional creators of Bloxorz, Pac-Man, Flappy Bird, and Doodle Jump
+
+All rights remain with their respective owners.
+
+PURPOSE OF THE REPOSITORY
+
+This repository exists solely for non-commercial purposes such as:
+
+    Digital preservation
+
+    Archival and historical reference
+
+    Educational use
+
+Adobe Flash Player has been officially discontinued, and this project aims to preserve access to culturally and historically significant Flash-based games.
+
+This repository is not intended for commercial use or monetization of any kind.
+
+FLASH SOFTWARE NOTICE
+
+This repository includes the following software for compatibility and preservation purposes:
+
+    Ruffle, an open-source Adobe Flash emulator distributed under its own license
+
+    Adobe Flash Player, which is no longer supported by Adobe
+
+Ruffle is the property of its respective developers and is governed by its own licensing terms. Adobe Flash Player is included strictly for legacy compatibility.
+
+No ownership of Ruffle or Adobe Flash Player is claimed. The repository maintainer is not responsible for security risks, system instability, or compatibility issues arising from the use of legacy Flash software.
+
+DISCLAIMER OF WARRANTY AND LIABILITY
+
+All content in this repository is provided "as is", without warranty of any kind, express or implied.
+
+The repository maintainer shall not be held liable for:
+
+    Damage to hardware or software
+
+    Data loss or corruption
+
+    Security vulnerabilities
+
+    Legal consequences arising from the use, redistribution, or modification of repository contents
+
+Use of this repository is entirely at the user's own risk.
+
+REDISTRIBUTION NOTICE
+
+Redistribution, modification, or commercial use of the included games and assets may violate copyright laws unless permission is obtained from the respective rights holders.
+
+Users are responsible for ensuring their use of this repository complies with applicable laws in their jurisdiction.
+
+COPYRIGHT CONCERNS AND TAKEDOWN REQUESTS
+
+If you are a copyright holder and believe that content in this repository infringes upon your rights, please contact the repository maintainer or open an issue.
+
+Upon receipt of a valid request, the content in question will be promptly removed.
